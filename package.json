@@ -60,9 +60,9 @@
   },
   "devDependencies": {
     "@antfu/eslint-config": "10.0.0",
-    "@babel/cli": "8.1.4",
-    "@babel/core": "8.1.4",
-    "@babel/preset-env": "8.1.4",
+    "@babel/cli": "8.1.5",
+    "@babel/core": "8.1.5",
+    "@babel/preset-env": "8.1.5",
     "@vitejs/plugin-vue": "6.1.1",
     "@vitest/coverage-v8": "5.1.2",
     "@vue/test-utils": "2.6.0",

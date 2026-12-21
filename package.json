@@ -63,7 +63,7 @@
     "@babel/cli": "8.1.8",
     "@babel/core": "8.1.8",
     "@babel/preset-env": "8.1.5",
-    "@vitejs/plugin-vue": "6.1.1",
+    "@vitejs/plugin-vue": "6.1.2",
     "@vitest/coverage-v8": "5.1.2",
     "@vue/test-utils": "2.6.0",
     "esbuild": "0.28.2",

@@ -137,4 +137,4 @@ MIT
 
 ## Author
 
-PhyberApex
+Made by [Janis Walliser (PhyberApex)](https://phyberapex.de).

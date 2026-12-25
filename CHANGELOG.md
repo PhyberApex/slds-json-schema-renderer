@@ -5,6 +5,21 @@
 
 * **deps:** update dependency motion-v to v2.8.0 ([#339](https://github.com/PhyberApex/slds-json-schema-renderer/issues/339)) ([b4810ed](https://github.com/PhyberApex/slds-json-schema-renderer/commit/b4810edc09830005fae0e658d9feebdd8b7cfc64))
 
+## [1.6.4](https://github.com/PhyberApex/slds-json-schema-renderer/compare/v1.6.3...v1.6.4) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @apidevtools/json-schema-ref-parser to v16.1.1 ([#450](https://github.com/PhyberApex/slds-json-schema-renderer/issues/450)) ([f6c5431](https://github.com/PhyberApex/slds-json-schema-renderer/commit/f6c54318bb9993a97df83526affb5a6da1728951))
+* **deps:** update dependency @apidevtools/json-schema-ref-parser to v16.1.3 ([#479](https://github.com/PhyberApex/slds-json-schema-renderer/issues/479)) ([d4c6205](https://github.com/PhyberApex/slds-json-schema-renderer/commit/d4c6205a043e55ba7b6c79325b699df5d939bb97))
+* **deps:** update dependency @apidevtools/json-schema-ref-parser to v16.1.8 ([#481](https://github.com/PhyberApex/slds-json-schema-renderer/issues/481)) ([18d1b98](https://github.com/PhyberApex/slds-json-schema-renderer/commit/18d1b98835bfaf67d346295dd27a0cebecfeaf45))
+* **deps:** update dependency glob to v14.0.7 ([#457](https://github.com/PhyberApex/slds-json-schema-renderer/issues/457)) ([e96248c](https://github.com/PhyberApex/slds-json-schema-renderer/commit/e96248ca54e4bb43d0019e232e6b21174e7cb121))
+* **deps:** update dependency glob to v14.0.8 ([#464](https://github.com/PhyberApex/slds-json-schema-renderer/issues/464)) ([5d782e5](https://github.com/PhyberApex/slds-json-schema-renderer/commit/5d782e56b89ff9f67ce304d694f467a9c48f0f67))
+* **deps:** update dependency glob to v14.0.9 ([#468](https://github.com/PhyberApex/slds-json-schema-renderer/issues/468)) ([0a68595](https://github.com/PhyberApex/slds-json-schema-renderer/commit/0a68595a3786f29895838811fd27aefb6975f507))
+* **deps:** update dependency motion-v to v2.14.0 ([#467](https://github.com/PhyberApex/slds-json-schema-renderer/issues/467)) ([b05ea12](https://github.com/PhyberApex/slds-json-schema-renderer/commit/b05ea127344d702c6cc3c59ecf92d2dccd741e6b))
+* **deps:** update dependency motion-v to v2.14.1 ([#474](https://github.com/PhyberApex/slds-json-schema-renderer/issues/474)) ([caaccda](https://github.com/PhyberApex/slds-json-schema-renderer/commit/caaccdae6842d50b3b2186d0f2173ce50b7d695c))
+* **deps:** update dependency motion-v to v2.15.0 ([#486](https://github.com/PhyberApex/slds-json-schema-renderer/issues/486)) ([74aa057](https://github.com/PhyberApex/slds-json-schema-renderer/commit/74aa0573e39a1a74d10ea3c0181ab0a5ad5fbc08))
+
 ## [1.6.3](https://github.com/PhyberApex/slds-json-schema-renderer/compare/v1.6.2...v1.6.3) (2026-11-24)
 
 
